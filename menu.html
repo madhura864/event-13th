@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Our Menu</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="review.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="menu">
+
+<div class="item">
+<img src="pizza.jpg" width="150" height="120">
+<h3>🍕 Pizza</h3>
+<p>₹200</p>
+<button onclick="addToCart('Pizza',200)">Add</button>
+</div>
+
+<div class="item">
+<img src="burger.jpg" width="150" height="120">
+<h3>🍔 Burger</h3>
+<p>₹150</p>
+<button onclick="addToCart('Burger',150)">Add</button>
+</div>
+
+<div class="item">
+<img src="pasta.jpg" width="150" height="120">
+<h3>🍝 Pasta</h3>
+<p>₹180</p>
+<button onclick="addToCart('Pasta',180)">Add</button>
+</div>
+
+<div class="item">
+<img src="cold coffee.jpg" width="150" height="120">
+<h3>🥤 Cold Coffee</h3>
+<p>₹100</p>
+<button onclick="addToCart('Coffee',100)">Add</button>
+</div>
+
+
+</div>
+
+<h2>Your Cart</h2>
+<div id="cart"></div>
+<h3 id="total">Total: ₹0</h3>
+<button onclick="generateBill()">Generate Bill</button>
+
+
+<footer>
+<p>© Royal Restaurant</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
